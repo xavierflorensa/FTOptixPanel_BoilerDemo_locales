@@ -1,0 +1,165 @@
+Name: Translations
+Id: g=6f3da805eee577c8578d06ab0be06bf8
+Type: TranslationsCategoryFolder
+Children:
+- Name: LocalizationDictionary1
+  Id: g=5d2efe56e40b443d216a4c161312a8b3
+  Type: LocalizationDictionary
+  DataType: String
+  ValueRank: OneOrMoreDimensions
+  ArrayDimensions: [0,0]
+  Value: 
+   {
+    "Type": 12,
+    "Dimensions": [91,5],
+    "Body": [
+     "","en-US","it-IT","ca-ES","es-ES",
+     "Save","Save","Salva","Desa","Guardar",
+     "Delete","Delete","Cancella","Suprimeix","Eliminar",
+     "RecipeApply","Recipe applied","Ricetta applicata","Recepta aplicada","",
+     "Apply","Apply","Applica","Aplica","Aplicar",
+     "Load","Load","Carica","Carrega","Cargar",
+     "RecipeDeleted","Recipe deleted","Ricetta eliminata","Recepta suprimida","",
+     "RecipeLoaded","Recipe loaded","Ricetta caricata","Recepta carregada","",
+     "Acknowledge","Acknowledge","Riconosci","Reconeix","Reconocer",
+     "Acknowledge All","Acknowledge All","Riconosci Tutti","Reconeix-ho tot","Reconocer todo",
+     "Confirm","Confirm","Conferma","Confirma","Confirmar",
+     "Confirm All","Confirm All","Conferma tutti","Confirma-ho tot","Confirmar todo",
+     "SourceName","Source Variable","Variabile Sorgente","Variable d’origen","",
+     "Timestamp","Timestamp","Timestamp","Marca de temps","Marca de tiempo",
+     "Name","Name","Nome","Nom","Nombre",
+     "Message","Message","Messaggio","Missatge","Mensaje",
+     "Active","Active","Attivo","Actiu","Activo",
+     "Acked","Acked","Riconosciuto","Reconeigut","Reconocido",
+     "Confirmed","Confirmed","Confermato","Confirmat","Confirmado",
+     "Severity","Severity","Gravità","Gravetat","Severidad",
+     "Refresh","Refresh","Aggiorna","Actualitza","Actualizar",
+     "From","From","Da","Des de","Desde",
+     "To","To","A","Fins a","Hasta",
+     "ApplicationName","Application name","Nome applicazione","Nom de l’aplicació","",
+     "Reboot","Reboot","Riavvia","Reinicia","Reiniciar",
+     "DeviceName","Device name","Nome dispositivo","Nom del dispositiu","",
+     "DisableApplicationAndFirmwareUpdates","Disable application and firmware updates","Disabilita gli aggiornamenti di applicazione e firmware","Desactiva les actualitzacions d’aplicacions i firmware","",
+     "CatalogNumber","Catalog #","N. catalogo","Catàleg núm.","",
+     "CPUTemperature","CPU temperature","Temperatura CPU","Temperatura de la CPU","",
+     "ProductName","Product name","Nome prodotto","Nom del producte","",
+     "CPUUtilization","CPU utilization","Utilizzo CPU","Ús de la CPU","",
+     "LastDeploy","Last deploy","Ultimo trasferimento","Darrer desplegament","",
+     "LastReboot","Last reboot","Ultimo riavvio","Darrer reinici","",
+     "FreeMemory","Free memory","Memoria libera","Memòria lliure","",
+     "UsedMemory","Used memory","Memoria utilizzata","Memòria utilitzada","",
+     "PowerOnTime","Power on time","Tempo di attività","Temps encès","",
+     "FreeStorage","Free storage","Archiviazione libera","Emmagatzematge lliure","",
+     "UsedStorage","Used storage","Archiviazione utilizzata","Emmagatzematge utilitzat","",
+     "RebootToCommitChanges","Reboot to commit changes","Riavviare per applicare le modifiche","Reinicia per aplicar els canvis","",
+     "Configuration","Configuration","Configurazione","Configuració","Configuración",
+     "ProductInformation","Product Information","Informazioni sul prodotto","Informació del producte","",
+     "Diagnostics","Diagnostics","Diagnostica","Diagnòstics","Diagnósticos",
+     "FTOptixStudio","FT Optix Studio","FT Optix Studio","FT Optix Studio","",
+     "OptixPanelFirmware","OptixPanel firmware","Firmware OptixPanel","Firmware d’OptixPanel","",
+     "OS ","OS ","SO ","SO ","SO ",
+     "SystemManager","System Manager","System Manager","Gestor del sistema","",
+     "Versions","Versions","Versioni","Versions","Versiones",
+     "AssistancePanelTitle","Assistance","Assistenza","Assistència","",
+     "FTRemoteAccessConnection","FT Remote Access connection","Connessione a FT Remote Access","Connexió FT Remote Access","",
+     "Disconnected","Disconnected ","Disconnesso ","Desconnectat ","",
+     "Connected"," Connected"," Connesso"," Connectat","",
+     "RemoteConnections","Remote connections","Connessioni remote","Connexions remotes","",
+     "Yes","Yes","Sì","Sí","Sí",
+     "RegisterToDomainPassword","Password:","Password:","Contrasenya:","",
+     "RegisterToDomainString","To connect, add your device in FT Remote Access.","Per connettersi, aggiungere il proprio dispositivo in FT Remote Access.","","",
+     "Connecting"," Connecting"," Connessione in corso"," Connectant","",
+     "ContactInformation","Contact information","Informazioni di contatto","Informació de contacte","",
+     "Description","Description","Descrizione","Descripció","Descripción",
+     "No","No","No","No","No",
+     "RequestAssistance","Request Assistance ","Richiedi assistenza ","Sol·licita assistència ","",
+     "RequestsUnavailable","Assistance requests are unavailable for this device while disconnected.","Le richieste di assistenza non sono disponibili per questo dispositivo quando è disconnesso.","Les sol·licituds d’assistència no estan disponibles per a aquest dispositiu mentre estigui desconnectat.","",
+     "AssistanceRequested"," Assistance Requested"," Assistenza richiesta"," Assistència sol·licitada","",
+     "FillOutFieldsMessage","Fill out all fields to submit a request.","Compilare tutti i campi per presentare una richiesta.","Omple tots els camps per enviar una sol·licitud.","",
+     "RequestsDisabled","Assistance requests are disabled for this device. Please contact your system administrator.","Le richieste di assistenza sono disabilitate per questo dispositivo. Contattare l'amministratore di sistema.","Les sol·licituds d’assistència estan desactivades per a aquest dispositiu. Contacta amb l’administrador del sistema.","",
+     "ConnectionPanelTitleAsterisk","Connection *","Connessione *","Connexió *","",
+     "ConnectionPanelTitle","Connection","Connessione","Connexió","",
+     "FTRemoteAccessRuntimeVersion","FT Remote Access runtime version","Versione di runtime di FT Remote Access","Versió del runtime de FT Remote Access","",
+     "AllowUserToConnect","\"Allow user \"\"{0}\"\" from IP address {1} to connect?\"","\"Consentire all'utente \"\"{0}\"\" dall'indirizzo IP {1} di connettersi?\"","\"Permetre que l’usuari \"\"{0}\"\" des de l’adreça IP {1} es connecti?\"","",
+     "RegisterToDomainDeviceID","Device ID:","ID dispositivo:","ID del dispositiu:","",
+     "Mask","Mask","Maschera","Màscara","Máscara",
+     "DNS2","DNS 2","DNS 2","DNS 2","",
+     "DHCPClientEnabled","DHCP client enabled","Client DHCP abilitato","Client DHCP habilitat","",
+     "IPAddress","IP address","Indirizzo IP","Adreça IP","",
+     "DNS1","DNS 1","DNS 1","DNS 1","",
+     "LAN","LAN","LAN","LAN","LAN",
+     "WAN","WAN","WAN","WAN","WAN",
+     "DefaultGateway","Default gateway","Gateway predefinito","Passarel·la per defecte","",
+     "DateAndTime","Date and time","Data e ora","Data i hora","",
+     "TimeSynchronizationMode","Synchronization mode","Modalità sincronizzazione","Mode de sincronització","",
+     "TimeZone","Time zone","Fuso orario","Fus horari","",
+     "AutoMode","Auto (Remote NTP server)","Automatica (Server NTP remoto)","Automàtic (servidor NTP remot)","",
+     "LocalNTPServerInterfaces","Local NTP server interfaces","Interfacce server NTP locali","Interfícies del servidor NTP local","",
+     "RemoteNTPServer","Remote NTP server","Server NTP remoto","Servidor NTP remot","",
+     "PLCaddress","PLC address","Indirizzo PLC","Adreça PLC","",
+     "PLC","Auto (PLC)","Automatico (PLC)","Automàtic (PLC)","",
+     "ManualMode","Manual","Manuale","Manual","",
+     "Temperature Setpoint [°C]","Temperature Setpoint [°C]","","Consigna de temperatura [°C]","Consigna de temperatura [°C]",
+     "{0:f1} {1}","{0:f1} {1}","","{0:f1} {1}","{0:f1} {1}",
+     "FillLevel Setpoint [l]","FillLevel Setpoint [l]","","Consigna de nivell d’ompliment [l]","Consigna de nivel de llenado [l]",
+     "CD9002 - Warning: OPC-UA Station Offline","CD9002 - Warning: OPC-UA Station Offline","CD9002 - Attentione: OPC-UA Statione Fora di linia","CD9002 - Avís: estació OPC-UA fora de línia","CD9002 - Advertencia: estación OPC-UA fuera de línea",
+     "CD9001 - Warning: Ethernet/IP Station Offline","CD9001 - Warning: Ethernet/IP Station Offline","","CD9001 - Avís: Estació Ethernet/IP fora de línia",""
+    ]
+   }
+- Name: ImportAndExportTranslations
+  Id: g=f5fecf7459ae5419b045c1a85009ac92
+  Type: NetLogic
+  WriteMask: BrowseName|DataType|Description|DisplayName|MinimumSamplingInterval|UserAccessLevel
+  Children:
+  - Name: BehaviourStartPriority
+    Id: g=b65237ce17f6ed052abd6ec9d8e91524
+    Type: BehaviourStartPriorityVariableType
+    DataType: Byte
+    Value: 180
+  - Name: CSVPath
+    Id: g=bb6f90e7ce88e9baf488c2c4292f1210
+    Type: BaseDataVariableType
+    DataType: AbsoluteResourceUri
+    Value: "file:///C:/Users/xavier.florensa/OneDrive - RS Group plc/Documentos/Marketing/Producte/Software/Optix/FTOptixPanel_BoilerDemo_locales/dictionary_es-ES_completed.csv"
+  - Class: Method
+    Name: ExportTranslations
+    Id: g=42f0b488828152146ae3a410858dfd7e
+  - Class: Method
+    Name: ImportTranslations
+    Id: g=9a76558e16c71e85010c50f28e96039e
+  - Name: CharacterSeparator
+    Id: g=a3b0e31af4b30278f08085861fa00ff9
+    Type: BaseDataVariableType
+    DataType: String
+    Value: ","
+  - Name: WrapFields
+    Id: g=028180c542e80fd745dc136bf841abfd
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: LocalizationDictionary
+    Id: g=bf248bbeb4b47a7ad553bd7bd603becd
+    Type: NodePointer
+    DataType: NodeId
+    Children:
+    - Name: Kind
+      Id: g=3d565d16ef072ed7295dbc9c01f2bfde
+      Type: PropertyType
+      DataType: NodeId
+      Value: "/Types/VariableTypes/BaseVariableType/LocalizationDictionary"
+  - Name: ns=23;LibraryReference
+    Id: g=c777d0a51adcbb025c981d0a03a052af
+    Type: ObjectLibraryReference
+    DataType: ObjectLibraryReferenceDataType
+    Value: 
+     {
+      "TypeId": {
+       "Id": 72,
+       "Namespace": 23
+      },
+      "Body": {
+       "libraryGuid": "f0701375ee41467993d632db6a8fdaa5",
+       "objectGuid": "e7cab90d0ab7e8b5b02218e38bca9a0e",
+       "objectVersion": 1,
+       "highestIgnoredVersion": 0
+      }
+     }
